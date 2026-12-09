@@ -383,8 +383,8 @@ kbd {
 }
 
 .brand-mark img {
-  width: 22px;
-  height: 22px;
+  width: 30px;
+  height: 30px;
   object-fit: contain;
 }
 
@@ -1520,8 +1520,7 @@ kbd {
   right: -24px;
   bottom: -50px;
   width: 240px;
-  opacity: 0.055;
-  filter: grayscale(1) brightness(1.7);
+  opacity: 0.08;
   pointer-events: none;
 }
 
@@ -4297,3 +4296,14 @@ body.menu-open {
   }
 }
 
+
+.project-case {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.project-case strong {
+  color: var(--text-soft);
+}
