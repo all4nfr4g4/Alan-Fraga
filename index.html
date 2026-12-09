@@ -37,7 +37,7 @@
     />
     <meta name="twitter:image" content="https://all4nfr4g4.github.io/Alan-Fraga/assets/og-cover.png" />
 
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/logo-af-pinguim-oficial.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
     <link rel="manifest" href="site.webmanifest" />
 
@@ -76,7 +76,8 @@
         },
         "sameAs": [
           "https://www.linkedin.com/in/alan-fraga-46285b385/",
-          "https://github.com/all4nfr4g4"
+          "https://github.com/all4nfr4g4",
+          "https://www.instagram.com/alanfraga.cyber/"
         ],
         "knowsAbout": [
           "Cibersegurança defensiva",
@@ -103,7 +104,7 @@
       <div class="shell nav">
         <a class="brand" href="#inicio">
           <span class="brand-mark" aria-hidden="true">
-            <img src="assets/afpinguin.jpg" alt="Alan Fraga" />
+            <img src="assets/logo-af-pinguim-oficial.svg" alt="" />
           </span>
           <span class="brand-name">Alan Fraga<span> / security</span></span>
           <span class="sr-only"> — início</span>
@@ -175,8 +176,8 @@
             </p>
 
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#laboratorio">
-                Explorar laboratório
+              <a class="btn btn-primary" href="#projetos">
+                Ver projetos
                 <span class="btn-arrow" aria-hidden="true">↘</span>
               </a>
               <a class="btn btn-ghost" href="#contato">Falar comigo <span aria-hidden="true">↗</span></a>
@@ -337,7 +338,7 @@
 
             <div class="about-right">
               <article class="bio-card reveal">
-                <img class="bio-mark" src="assets/alan-fraga-logo.png" alt="" aria-hidden="true" />
+                <img class="bio-mark" src="assets/logo-af-pinguim-oficial.svg" alt="" aria-hidden="true" />
                 <span class="card-label">PERFIL</span>
                 <p>
                   Sou graduado em Análise e Desenvolvimento de Sistemas, com formação técnica em Eletrônica. Minha
@@ -382,6 +383,7 @@
                   <li><span>01</span> Preparatório CCST · Cisco Networking Academy</li>
                   <li><span>02</span> Bootcamp Santander Cibersegurança · DIO</li>
                   <li><span>03</span> Inglês intermediário · Fluencypass</li>
+                  <li><span>04</span> Microsoft DP-900 · DIO</li>
                 </ul>
               </article>
             </div>
@@ -548,7 +550,7 @@
                   <button class="btn btn-primary btn-sm" type="button" id="analyze-btn">
                     Analisar logs <span class="kbd-inline">⌘↵</span>
                   </button>
-                  <button class="btn btn-ghost btn-sm" type="button" id="sample-btn">Exemplo</button>
+                  <button class="btn btn-ghost btn-sm" type="button" id="sample-btn">Usar log de exemplo</button>
                   <button class="btn btn-ghost btn-sm" type="button" id="clear-btn">Limpar</button>
                 </div>
                 <p class="privacy-note" id="log-hint">
@@ -661,6 +663,7 @@
                   Parsing, correlação e priorização de eventos de autenticação e acesso web para transformar linhas de
                   log em hipóteses investigáveis.
                 </p>
+                <p class="project-case"><strong>Problema:</strong> excesso de linhas sem prioridade. <strong>Resultado:</strong> triagem local com hipóteses investigáveis. <strong>Limite:</strong> regras educacionais, sem substituir um SIEM.</p>
                 <div class="tags"><span>Python</span><span>Pandas</span><span>Regex</span><span>Linux</span></div>
                 <button class="project-open" type="button" data-dialog="case-soc">
                   Ver estudo de caso <span aria-hidden="true">↗</span>
@@ -687,6 +690,7 @@
                   Inventário de serviços, análise de exposição e aplicação de medidas de mitigação em uma VM Linux de
                   laboratório.
                 </p>
+                <p class="project-case"><strong>Problema:</strong> exposição desnecessária numa VM Linux. <strong>Resultado:</strong> inventário, firewall e SSH revisados. <strong>Limite:</strong> laboratório local, sem dados reais.</p>
                 <div class="tags"><span>Linux</span><span>SSH</span><span>UFW</span><span>Nmap</span></div>
                 <button class="project-open" type="button" data-dialog="case-hardening">
                   Ver estudo de caso <span aria-hidden="true">↗</span>
@@ -713,6 +717,7 @@
                   Scripts agendados para backup, organização de arquivos e registro de execução, com foco em
                   previsibilidade e falha silenciosa zero.
                 </p>
+                <p class="project-case"><strong>Problema:</strong> backup manual e fácil de esquecer. <strong>Resultado:</strong> rotina agendada, registrada e observável. <strong>Limite:</strong> automação pessoal, ainda sem alertas externos.</p>
                 <div class="tags"><span>Bash</span><span>systemd</span><span>Rclone</span><span>Logs</span></div>
                 <button class="project-open" type="button" data-dialog="case-automation">
                   Ver estudo de caso <span aria-hidden="true">↗</span>
@@ -820,6 +825,16 @@
                 <h4>Inglês intermediário</h4>
                 <p>Fluencypass · prática contínua</p>
               </article>
+              <article>
+                <span class="status-pill"><i></i> em andamento</span>
+                <h4>Microsoft DP-900</h4>
+                <p>DIO · fundamentos de dados no Azure</p>
+              </article>
+              <article>
+                <span class="status-pill"><i></i> concluído</span>
+                <h4>Técnicas de Exploração de Vulnerabilidades</h4>
+                <p>DIO · certificado recebido em dezembro de 2026</p>
+              </article>
             </div>
 
             <div class="learning-extra">
@@ -886,6 +901,11 @@
                   <span><small>GITHUB</small>@all4nfr4g4</span>
                   <span class="row-arrow" aria-hidden="true">↗</span>
                 </a>
+                <a class="contact-row" href="https://www.instagram.com/alanfraga.cyber/" target="_blank" rel="noopener">
+                  <span class="contact-icon" aria-hidden="true">IG</span>
+                  <span><small>INSTAGRAM</small>@alanfraga.cyber</span>
+                  <span class="row-arrow" aria-hidden="true">↗</span>
+                </a>
               </div>
             </div>
 
@@ -949,7 +969,7 @@
         <div class="footer-brand-col">
           <a class="brand" href="#inicio">
             <span class="brand-mark" aria-hidden="true">
-              <img src="assets/afpinguin.jpg" alt="Alan Fraga" />
+              <img src="assets/logo-af-pinguim-oficial.svg" alt="" />
             </span>
             <span class="brand-name">Alan Fraga<span> / security</span></span>
             <span class="sr-only"> — início</span>
@@ -970,6 +990,7 @@
           <span class="card-label">CONECTAR</span>
           <a href="https://www.linkedin.com/in/alan-fraga-46285b385/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
           <a href="https://github.com/all4nfr4g4" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/alanfraga.cyber/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
           <a href="mailto:all4nfr4g4@gmail.com">E-mail <span aria-hidden="true">↗</span></a>
         </div>
 

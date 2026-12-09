@@ -1116,9 +1116,8 @@
     if (sampleButton) {
       sampleButton.addEventListener("click", () => {
         input.value = SAMPLE_LOGS;
-        resetReport();
-        showToast("Exemplo carregado. Clique em Analisar logs.");
-        input.focus();
+        run();
+        showToast("Log de exemplo analisado localmente.");
       });
     }
 
