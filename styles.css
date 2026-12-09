@@ -4307,3 +4307,34 @@ body.menu-open {
 .project-case strong {
   color: var(--text-soft);
 }
+
+.faith-note {
+  position: relative;
+  z-index: 1;
+  margin-top: 18px;
+  padding: 16px 18px;
+  border-left: 2px solid var(--accent);
+  background: rgba(184, 242, 74, 0.045);
+}
+
+.faith-note p {
+  max-width: 100%;
+}
+
+.faith-note blockquote {
+  margin: 12px 0 0;
+  color: var(--text-soft);
+  font-size: 13px;
+  font-style: italic;
+  line-height: 1.75;
+}
+
+.faith-note cite {
+  display: block;
+  margin-top: 7px;
+  color: var(--accent);
+  font: 500 10px var(--mono);
+  font-style: normal;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
