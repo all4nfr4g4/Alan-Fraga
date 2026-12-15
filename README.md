@@ -4,6 +4,15 @@ Portfólio pessoal de cibersegurança defensiva, operações SOC, análise de lo
 
 Site estático (HTML, CSS e JavaScript puro), sem build e sem dependências de runtime.
 
+## Perfis oficiais
+
+- Instagram: [@alanfraga.cyber](https://www.instagram.com/alanfraga.cyber/)
+- LinkedIn: [Alan Fraga](https://www.linkedin.com/in/alan-da-silva-santos-46285b385)
+- GitHub: [all4nfr4g4](https://github.com/all4nfr4g4)
+- Site: [all4nfr4g4.github.io/Alan-Fraga](https://all4nfr4g4.github.io/Alan-Fraga/)
+
+Segurança digital e presença online em Salvador e Lauro de Freitas, com atendimento presencial e remoto.
+
 ## Recursos
 
 - **Laboratório de triagem de logs**: analisa logs colados pelo usuário no próprio navegador (brute force SSH, injeção web, varredura de caminhos, sudo, firewall e webshell).

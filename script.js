@@ -5,7 +5,7 @@
   const $$ = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
 
   const EMAIL = "all4nfr4g4@gmail.com";
-  const LINKEDIN = "https://www.linkedin.com/in/alan-fraga-46285b385/";
+  const LINKEDIN = "https://www.linkedin.com/in/alan-da-silva-santos-46285b385";
   const GITHUB = "https://github.com/all4nfr4g4";
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const finePointer = window.matchMedia("(pointer: fine)");
