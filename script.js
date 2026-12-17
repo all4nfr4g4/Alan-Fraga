@@ -148,7 +148,7 @@
   }
 
   function initScrollSpy() {
-    const ids = ["inicio", "sobre", "atuacao", "laboratorio", "projetos", "experiencia", "contato"];
+    const ids = ["inicio", "sobre", "atuacao", "laboratorio", "projetos", "experiencia", "servicos", "contato"];
     const navMap = new Map();
     const railMap = new Map();
 
@@ -443,8 +443,16 @@
     },
     {
       group: "Navegação",
-      label: "Contato",
+      label: "Serviços",
       hint: "07",
+      icon: "✦",
+      keywords: "servicos email profissional google instagram whatsapp site presenca digital seguranca contas dados automacao suporte",
+      run: () => goTo("servicos"),
+    },
+    {
+      group: "Navegação",
+      label: "Contato",
+      hint: "08",
       icon: "@",
       keywords: "contato email fale comigo",
       run: () => goTo("contato"),
