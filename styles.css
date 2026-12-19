@@ -4503,3 +4503,11 @@ section,.card,.project-card,.service-card{transition:transform .45s cubic-bezier
 .card:hover,.project-card:hover,.service-card:hover{transform:translateY(-4px);box-shadow:0 26px 60px rgba(23,26,31,.16)}
 a,button{transition:all .28s ease}
 @media (prefers-reduced-motion: reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Animações inspiradas em Igloo/Montfort — camada elegante */
+.reveal{opacity:0;transform:translateY(34px);filter:blur(6px);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1),filter .9s ease}
+.reveal.is-visible{opacity:1;transform:none;filter:none}
+.hero h1,.hero .lead{animation:riseIn 1.1s cubic-bezier(.22,1,.36,1) both}
+.hero .lead{animation-delay:.15s}
+@keyframes riseIn{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+.contact-decoration-logo{transition:transform .2s ease-out}

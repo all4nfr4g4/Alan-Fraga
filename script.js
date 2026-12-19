@@ -1329,4 +1329,12 @@
   }
 
 
+
+// Parallax suave da logo no contato + revelação escalonada
+(function(){
+  const logo=document.querySelector('.contact-decoration-logo');
+  if(logo && matchMedia('(prefers-reduced-motion: no-preference)').matches){
+    addEventListener('scroll',()=>{const r=logo.getBoundingClientRect();const y=(innerHeight-r.top)*0.04;logo.style.transform=`translateY(${-y}px)`;},{passive:true});
+  }
+})();
 })();
